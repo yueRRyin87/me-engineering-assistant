@@ -1,0 +1,27 @@
+# Local configuration
+.env
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Test coverage
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local RAG and MLflow data
+.chroma/
+mlruns/
+mlflow.db
+
+# Operating system files
+.DS_Store
